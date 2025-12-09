@@ -1,5 +1,5 @@
 # polyacrylates
-# Polarizable MD simulations using AMOEBA Force Field and Monte Carlo Simulations in Python for the study: "Polyacrylates with protein recognition and functional modulation".
+# Polarizable MD simulations using AMOEBA Force Field and Monte Carlo Simulations in Python for the study: "Tuning Polyacrylate Composition to Recognize and Modulate Fluorescent Proteins".
 
 ### Input files for the polarizable MD simulations:
 f1seq1.xyz, f1seq2.xyz, f8seq1.xyz, pegseq1.xyz - in Tinker XYZ format
@@ -35,4 +35,5 @@ euclideandistance.py - for calculation of Euclidean Distances
 
 If you use this repository or scripts in your work, please cite the associated publication:
 
-```Polyacrylates with protein recognition and functional modulation, Darwin C. Gomez, Swarnadeep Seth, Ronnie Mondal, Stephen J. Koehler, Jared G. Baker, Charles Plate, Ian C. Anderson, Mikayla R. Smith, Joey Gloriod, Morgan Gunter, Valerie Vaissier Welborn, Sanket A. Deshmukh, C. Adrian Figg, Journal Name, Year. [DOI/link to be added when available]```
+```Tuning Polyacrylate Composition to Recognize and Modulate Fluorescent Proteins, Darwin C. Gomez, Swarnadeep Seth, Ronnie Mondal, Stephen J. Koehler, Jared G. Baker, Charles Plate, Ian C. Anderson, Mikayla R. Smith, Joey Gloriod, Morgan Gunter, Valerie Vaissier Welborn, Sanket A. Deshmukh, C. Adrian Figg, Angewandte Chemie International Edition, e20032, 2025. doi:10.1002/anie.202520032``` Link: <https://doi.org/10.1002/anie.202520032>
+
